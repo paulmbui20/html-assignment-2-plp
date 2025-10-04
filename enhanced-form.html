@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Demonstration of HTML5 lists, tables, media, and advanced forms with built-in validation.">
+  <meta name="author" content="Your Name">
+  <title>Enhancing HTML5 Content & Mastering Forms</title>
+</head>
+<body>
+
+  <!-- Header -->
+  <header>
+    <h1>Enhancing HTML5 Content & Mastering Forms</h1>
+    <p>Demonstrating advanced HTML5 structure, multimedia integration, and form validation.</p>
+  </header>
+
+  <main>
+
+    <!-- Section 1: Lists -->
+    <section aria-labelledby="lists-section">
+      <h2 id="lists-section">Organizing Content with Lists</h2>
+      <p>HTML5 supports ordered, unordered, and definition lists to structure content logically.</p>
+
+      <article>
+        <h3>Example: Web Development Steps</h3>
+        <ol>
+          <li>Plan your layout and structure.</li>
+          <li>Write semantic HTML.</li>
+          <li>Add styling with CSS.</li>
+          <li>Enhance interactivity with JavaScript.</li>
+        </ol>
+      </article>
+
+      <article>
+        <h3>Example: Common Web Technologies</h3>
+        <ul>
+          <li>HTML5</li>
+          <li>CSS3</li>
+          <li>JavaScript</li>
+          <li>Accessibility APIs</li>
+        </ul>
+      </article>
+
+      <article>
+        <h3>Example: Key Definitions</h3>
+        <dl>
+          <dt>Semantic HTML</dt>
+          <dd>Using HTML elements that clearly describe their meaning and role.</dd>
+          <dt>Accessibility</dt>
+          <dd>Designing content so it can be used by everyone, including those with disabilities.</dd>
+        </dl>
+      </article>
+    </section>
+
+    <hr>
+
+    <!-- Section 2: Tables -->
+    <section aria-labelledby="table-section">
+      <h2 id="table-section">Using Tables for Structured Data</h2>
+      <p>The table below shows sample course modules and durations.</p>
+
+      <table border="1" aria-label="Course modules and durations">
+        <caption>Web Development Course Outline</caption>
+        <thead>
+          <tr>
+            <th scope="col">Module</th>
+            <th scope="col">Description</th>
+            <th scope="col">Duration</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>HTML5 Basics</td>
+            <td>Introduction to semantic elements and document structure.</td>
+            <td>2 Weeks</td>
+          </tr>
+          <tr>
+            <td>CSS Styling</td>
+            <td>Designing and styling pages for visual appeal.</td>
+            <td>3 Weeks</td>
+          </tr>
+          <tr>
+            <td>JavaScript Essentials</td>
+            <td>Adding interactivity and logic to web applications.</td>
+            <td>4 Weeks</td>
+          </tr>
+        </tbody>
+      </table>
+    </section>
+
+    <hr>
+
+    <!-- Section 3: Media -->
+    <section aria-labelledby="media-section">
+      <h2 id="media-section">Embedding Media with HTML5</h2>
+      <p>Media elements enhance content accessibility and engagement.</p>
+
+      <figure>
+        <img src="assets/images/nature.jpg" alt="A person coding a website on a laptop" width="400">
+        <figcaption>Figure 1: Web development in action.</figcaption>
+      </figure>
+
+      <figure>
+        <audio controls>
+          <source src="assets/audio/audio.mp3" type="audio/mpeg">
+          Your browser does not support the audio element.
+        </audio>
+        <figcaption>Audio Example: Web Development Tips.</figcaption>
+      </figure>
+
+      <figure>
+        <video width="400" controls poster="assets/images/nature.jpg">
+          <source src="assets/videos/nature-video1.mp4" type="video/mp4">
+          Your browser does not support the video tag.
+        </video>
+        <figcaption>Video Example: Introduction to HTML5.</figcaption>
+      </figure>
+    </section>
+
+    <hr>
+
+    <!-- Section 4: HTML5 Form -->
+    <section aria-labelledby="form-section">
+      <h2 id="form-section">HTML5 Form with Built-in Validation</h2>
+      <p>Use the form below to register for the web development course.</p>
+
+      <form action="#" method="post" autocomplete="on">
+        
+        <fieldset>
+          <legend>Personal Information</legend>
+          <label for="fullname">Full Name:</label>
+          <input type="text" id="fullname" name="fullname" placeholder="Enter your full name" required minlength="3"><br><br>
+
+          <label for="email">Email Address:</label>
+          <input type="email" id="email" name="email" placeholder="example@mail.com" required><br><br>
+
+          <label for="phone">Phone Number:</label>
+          <input type="tel" id="phone" name="phone" pattern="[0-9]{10}" placeholder="10-digit number" required><br><br>
+        </fieldset>
+
+        <fieldset>
+          <legend>Course Preferences</legend>
+
+          <label for="course">Select Course:</label>
+          <select id="course" name="course" required>
+            <option value="">--Choose a course--</option>
+            <option value="html">HTML5 Basics</option>
+            <option value="css">CSS Styling</option>
+            <option value="js">JavaScript Essentials</option>
+          </select><br><br>
+
+          <p>Preferred Mode:</p>
+          <label><input type="radio" name="mode" value="online" required> Online</label>
+          <label><input type="radio" name="mode" value="in-person"> In-Person</label><br><br>
+
+          <p>Additional Interests:</p>
+          <label><input type="checkbox" name="interest" value="accessibility"> Accessibility</label>
+          <label><input type="checkbox" name="interest" value="seo"> SEO</label>
+          <label><input type="checkbox" name="interest" value="design"> UI/UX Design</label><br><br>
+        </fieldset>
+
+        <fieldset>
+          <legend>Login Details</legend>
+          <label for="username">Username:</label>
+          <input type="text" id="username" name="username" required minlength="4" maxlength="15"><br><br>
+
+          <label for="password">Password:</label>
+          <input type="password" id="password" name="password"
+                 placeholder="At least 8 characters"
+                 required minlength="8"
+                 pattern="(?=.*[A-Za-z])(?=.*\d)[A-Za-z\d]{8,}">
+          <small>(Must contain at least one letter and one number)</small><br><br>
+
+          <label for="birthdate">Date of Birth:</label>
+          <input type="date" id="birthdate" name="birthdate" required><br><br>
+        </fieldset>
+
+        <fieldset>
+          <legend>Other Details</legend>
+          <label for="comments">Comments or Questions:</label><br>
+          <textarea id="comments" name="comments" rows="4" cols="50" placeholder="Type your message here..."></textarea><br><br>
+
+          <label for="readonly-info">Referral Code:</label>
+          <input type="text" id="readonly-info" name="referral" value="WEB2025" readonly><br><br>
+        </fieldset>
+
+        <button type="submit">Submit</button>
+        <button type="reset">Reset</button>
+
+      </form>
+    </section>
+  </main>
+
+  <footer>
+    <p>&copy; 2025 Your Name | Contact: <a href="mailto:paulmbui20@gmail.com">paulmbui20@gmail.com</a></p>
+  </footer>
+
+</body>
+</html>
